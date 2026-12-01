@@ -1,3 +1,4 @@
+<!-- mcp-name: io.github.tanbopiao/iee-engine -->
 # IEE 引擎 · 本体-架构-算子补全 · iee-engine
 
 > 铭文：名定体生，体定用成
