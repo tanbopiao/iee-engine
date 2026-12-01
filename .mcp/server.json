@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.tanbopiao/iee-engine",
   "title": "IEE Engine 本体-架构-算子补全",
-  "description": "Ontology-architecture-operator completion MCP: map a named concept to logical ontology, layered architecture, and operator skeleton in three traceable stages. Pure stdlib, zero dependencies.",
+  "description": "Ontology → architecture → operator scaffold MCP in three traceable stages. Pure stdlib, zero deps.",
   "version": "0.1.0",
   "websiteUrl": "https://github.com/tanbopiao/iee-engine",
   "packages": [
