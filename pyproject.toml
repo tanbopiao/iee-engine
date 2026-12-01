@@ -1,9 +1,36 @@
-[project]
-name = "iee_engine"
-version = "0.1.0"
-description = "IEE 引擎 · 本体-架构-算子补全（名定体生，体定用成）"
-requires-python = ">=3.9"
-
 [build-system]
-requires = ["setuptools"]
+requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
+
+[project]
+name = "iee-engine"
+version = "0.1.0"
+description = "IEE Engine — ontology-architecture-operator completion MCP. Map a named concept to logical ontology, layered architecture, and operator skeleton. Pure stdlib, zero dependencies."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "元极恒一 (tanbopiao)" }]
+keywords = ["mcp", "ontology", "architecture", "code-generation", "scaffold", "yuanshu", "daotong"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Code Generators",
+]
+
+[project.urls]
+Homepage = "https://github.com/tanbopiao/iee-engine"
+Repository = "https://github.com/tanbopiao/iee-engine"
+
+[project.scripts]
+iee-engine-mcp = "iee_engine.mcp:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["iee_engine"]
