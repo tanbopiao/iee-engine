@@ -4,7 +4,7 @@ import sys, json
 
 from .core import DISPATCH, TOOLS_META
 
-SERVER_INFO = {"name": "iee-engine", "version": "0.1.0"}
+SERVER_INFO = {"name": "iee-engine", "version": "0.1.2"}
 
 
 def _reply(req_id, result):

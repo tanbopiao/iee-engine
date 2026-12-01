@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "iee-engine"
-version = "0.1.1"
-description = "IEE Engine — ontology-architecture-operator completion MCP. Map a named concept to logical ontology, layered architecture, and operator skeleton. Pure stdlib, zero dependencies."
+version = "0.1.2"
+description = "IEE Engine — ontology-architecture-operator completion MCP. Map a named concept to logical ontology, layered architecture, and operator skeleton. Pure stdlib, zero dependencies. mcprush.com-f8b2a802852c66b89077262b"
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }

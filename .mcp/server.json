@@ -3,7 +3,7 @@
   "name": "io.github.tanbopiao/iee-engine",
   "title": "IEE Engine 本体-架构-算子补全",
   "description": "Ontology → architecture → operator scaffold MCP in three traceable stages. Pure stdlib, zero deps.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "websiteUrl": "https://github.com/tanbopiao/iee-engine",
   "packages": [
     {
