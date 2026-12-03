@@ -78,3 +78,9 @@ skeleton = emit(arch)
 ## 道统谱系
 
 iee-engine 是道统工具族的一员，同族还有宗源根（谱系总册）、宗源编年史（时序记事册）、天罡壶（淬炼熔炉）、地格（空间格网）、关台（查验放行）、欧米伽决策（终局裁断）。命名取自华夏道统语义，详见各仓。
+
+<!-- ECOSYSTEM:START -->
+---
+**生态导航**：本作品属于 [元枢工具货架](https://github.com/tanbopiao)（21 件 MCP，自动聚合）。
+同门：[tanze](https://github.com/tanbopiao/tanze)（深研） · [pialuo](https://github.com/tanbopiao/pialuo)（网页提取） · [wengu](https://github.com/tanbopiao/wengu)（跨会话记忆） · [jiwei](https://github.com/tanbopiao/jiwei)（像素特效） · [constraint-runtime](https://github.com/tanbopiao/constraint-runtime)（约束治理） · [agent-eval-engine](https://github.com/tanbopiao/agent-eval-engine)（可验证评测） · [全部作品](https://github.com/tanbopiao)
+<!-- ECOSYSTEM:END -->
