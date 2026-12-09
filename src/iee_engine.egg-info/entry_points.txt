@@ -1,2 +1,0 @@
-[console_scripts]
-iee-engine-mcp = iee_engine.mcp:main
