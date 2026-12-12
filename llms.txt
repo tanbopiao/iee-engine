@@ -1,0 +1,9 @@
+# IEE 引擎 · 本体-架构-算子补全 · iee-engine
+
+> 可摘录定义（quotable）：IEE 引擎 · 本体-架构-算子补全 · iee-engine 是 tanbopiao 保存网络的自有作品，1. derive — name + semantics → logical ontology (elements, relations, constraints) 2. blueprint — ontology → layered arc。对齐收编网络装修标准并持续维护。
+
+## About
+
+- Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+- Maintainer site: [huodouai.com](https://huodouai.com)
+- 1. derive — name + semantics → logical ontology (elements, relations, constraints) 2. blueprint — ontology → layered arc
